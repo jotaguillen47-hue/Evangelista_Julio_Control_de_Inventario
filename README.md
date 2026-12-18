@@ -58,7 +58,8 @@ Existencia actual, valor del inventario y mensajes de alerta.
 
 ### Confirmación antes de sacar unidades
 
-<img width="939" height="497" alt="{74DC021A-9314-4B76-9DE0-26021C60A968}" src="https://github.com/user-attachments/assets/f1b24355-3574-46d4-a26c-600ed1ee58e9" />
+<img width="934" height="493" alt="{B845F74D-1688-406E-AD02-C65793ECA41C}" src="https://github.com/user-attachments/assets/63ee0879-b49a-481b-b0d3-419924cffb74" />
+
 
 ### Intento de sacar más de lo que hay
 
