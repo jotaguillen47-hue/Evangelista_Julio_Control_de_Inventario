@@ -44,16 +44,20 @@ Existencia actual, valor del inventario y mensajes de alerta.
 ### Caso de Prueba 
 
 ## Salida
-<img width="932" height="501" alt="{B53AC838-1C49-4004-81BE-DC73D469C7A8}" src="https://github.com/user-attachments/assets/4f67a177-b161-4da1-a805-3be514a907f5" />
+<img width="936" height="497" alt="{323D4933-07B3-4754-B21C-E151EBBD1143}" src="https://github.com/user-attachments/assets/9b71a31e-1411-496e-b445-decdd070fa35" />
+
 
 ## Entrada
-<img width="935" height="490" alt="{32EC2A2F-41A7-4119-B825-146CCF4D7081}" src="https://github.com/user-attachments/assets/28524571-5b73-4ffb-87ba-bb63b878dad5" />
+<img width="937" height="497" alt="{84F7F2BB-820F-4D70-BB19-DF5A4B69F4EC}" src="https://github.com/user-attachments/assets/620d5d15-b0f9-41e3-8cab-5527bacabbd1" />
+
 
 ### Registro con datos incorrectos
 
-<img width="943" height="498" alt="{8F9958FF-7040-49CA-B384-5F64263432BA}" src="https://github.com/user-attachments/assets/51dfa1ae-72fb-46cd-8a00-e30b6135fd3e" />
+<img width="940" height="496" alt="{C3A07C70-7901-4D6C-B670-D8A41BE4496F}" src="https://github.com/user-attachments/assets/c98d0938-df68-4c4a-9744-3866068ac2dd" />
 
-<img width="940" height="502" alt="{EB95B3C6-82D5-4972-AEE9-219DFE731291}" src="https://github.com/user-attachments/assets/16415fbc-7750-406c-8ab8-e59991eda67e" />
+
+<img width="933" height="493" alt="{50BED527-BB96-4EA5-ACEB-2FF7518388AD}" src="https://github.com/user-attachments/assets/28a8b174-04f4-47bc-93a1-2fdab8b7da73" />
+
 
 
 ### Confirmación antes de sacar unidades
@@ -63,8 +67,14 @@ Existencia actual, valor del inventario y mensajes de alerta.
 
 ### Intento de sacar más de lo que hay
 
-<img width="937" height="496" alt="{5276FDB7-3DAE-4854-9E0D-11FC5074AEF1}" src="https://github.com/user-attachments/assets/9d6f77b7-bf86-4c81-a955-d07b77e5bcfd" />
+<img width="935" height="498" alt="{060473F8-862B-4053-9CF1-9A1FCA7C4D49}" src="https://github.com/user-attachments/assets/84de9329-8871-44dd-8a18-b2e4954d3b6d" />
+
 
 ### Alerta de reposición
 
-<img width="935" height="495" alt="{745476B5-6D9F-4152-819C-0F34573F9B30}" src="https://github.com/user-attachments/assets/8d0a14e9-ba72-4e68-9f60-4bbb2dc45ab5" />
+<img width="934" height="495" alt="{6DCAF501-38C7-4880-9CD8-41EF36999DC3}" src="https://github.com/user-attachments/assets/56d1b56e-f523-4698-948b-5873217701f5" />
+
+### salir del programa
+<img width="936" height="491" alt="{AB1004E2-69D1-477F-9E50-AC464A77B10A}" src="https://github.com/user-attachments/assets/5a9933a6-64f3-4bf9-a2b8-b16acff35458" />
+
+
