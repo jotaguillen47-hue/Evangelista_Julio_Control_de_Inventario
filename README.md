@@ -43,13 +43,16 @@ Existencia actual, valor del inventario y mensajes de alerta.
 
 ### Caso de Prueba
 <img width="932" height="501" alt="{B53AC838-1C49-4004-81BE-DC73D469C7A8}" src="https://github.com/user-attachments/assets/4f67a177-b161-4da1-a805-3be514a907f5" />
+
 <img width="935" height="490" alt="{32EC2A2F-41A7-4119-B825-146CCF4D7081}" src="https://github.com/user-attachments/assets/28524571-5b73-4ffb-87ba-bb63b878dad5" />
 
 
 
 ### Campos inválidos
 
+<img width="943" height="498" alt="{8F9958FF-7040-49CA-B384-5F64263432BA}" src="https://github.com/user-attachments/assets/51dfa1ae-72fb-46cd-8a00-e30b6135fd3e" />
 
+<img width="940" height="502" alt="{EB95B3C6-82D5-4972-AEE9-219DFE731291}" src="https://github.com/user-attachments/assets/16415fbc-7750-406c-8ab8-e59991eda67e" />
 
 ### Entrada aplicada
 
