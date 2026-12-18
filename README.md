@@ -54,6 +54,8 @@ Existencia actual, valor del inventario y mensajes de alerta.
 
 
 ### Salida con confirmación
+<img width="939" height="497" alt="{74DC021A-9314-4B76-9DE0-26021C60A968}" src="https://github.com/user-attachments/assets/f1b24355-3574-46d4-a26c-600ed1ee58e9" />
+
 
 
 
