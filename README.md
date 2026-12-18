@@ -58,6 +58,7 @@ Existencia actual, valor del inventario y mensajes de alerta.
 
 
 ### Salida mayor que la existencia
+<img width="937" height="496" alt="{5276FDB7-3DAE-4854-9E0D-11FC5074AEF1}" src="https://github.com/user-attachments/assets/9d6f77b7-bf86-4c81-a955-d07b77e5bcfd" />
 
 
 
