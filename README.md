@@ -41,8 +41,9 @@ Existencia actual, valor del inventario y mensajes de alerta.
 
 ## Capturas
 
-### Producto registrado
+### Caso de Prueba
 <img width="932" height="501" alt="{B53AC838-1C49-4004-81BE-DC73D469C7A8}" src="https://github.com/user-attachments/assets/4f67a177-b161-4da1-a805-3be514a907f5" />
+<img width="935" height="490" alt="{32EC2A2F-41A7-4119-B825-146CCF4D7081}" src="https://github.com/user-attachments/assets/28524571-5b73-4ffb-87ba-bb63b878dad5" />
 
 
 
