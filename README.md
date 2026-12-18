@@ -42,6 +42,7 @@ Existencia actual, valor del inventario y mensajes de alerta.
 ## Capturas
 
 ### Producto registrado
+<img width="932" height="501" alt="{B53AC838-1C49-4004-81BE-DC73D469C7A8}" src="https://github.com/user-attachments/assets/4f67a177-b161-4da1-a805-3be514a907f5" />
 
 
 
