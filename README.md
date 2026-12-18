@@ -2,7 +2,7 @@
 
 ## Nombre
 
-Julio Evangelista
+Julio Cesar Evangelista Guillen
 
 ## Matrícula
 
@@ -37,30 +37,30 @@ Este programa fue desarrollado en C# (Windows Forms) para controlar el inventari
 
 ## Salida
 
-Existencia actual, valor del inventario y mensajes de alerta (Error, Warning, Question e Information).
+Existencia actual, valor del inventario y mensajes de alerta.
 
 ## Capturas
 
 ### Producto registrado
 
-![Producto registrado](capturas/producto-registrado.png)
+
 
 ### Campos inválidos
 
-![Campos inválidos](capturas/campos-invalidos.png)
+
 
 ### Entrada aplicada
 
-![Entrada aplicada](capturas/entrada.png)
+
 
 ### Salida con confirmación
 
-![Salida con confirmación](capturas/salida-confirmacion.png)
+
 
 ### Salida mayor que la existencia
 
-![Salida mayor que la existencia](capturas/salida-error.png)
+
 
 ### Producto por reponer
 
-![Producto por reponer](capturas/reponer.png)
+
