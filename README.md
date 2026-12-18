@@ -66,5 +66,6 @@ Existencia actual, valor del inventario y mensajes de alerta.
 
 
 ### Producto por reponer
+<img width="935" height="495" alt="{745476B5-6D9F-4152-819C-0F34573F9B30}" src="https://github.com/user-attachments/assets/8d0a14e9-ba72-4e68-9f60-4bbb2dc45ab5" />
 
 
